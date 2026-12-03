@@ -21,6 +21,10 @@ STATUS: REPOSIÇÃO URGENTE
             System.out.println("STATUS: SEM ESTOQUE");
         } else if (estoque[i] <= 5) {
             System.out.println("STATUS: REPOSIÇÃO URGENTE");
+        } else if (estoque[i] <= 9) {
+            System.out.println("STATUS: ESTOQUE CRÍTICO");
+        } else {
+            System.out.println("STATUS: ESTOQUE NORMAL");
         }
     }
 
