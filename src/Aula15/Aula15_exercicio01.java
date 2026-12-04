@@ -1,3 +1,5 @@
+package Aula15;
+
 public class Aula15_exercicio01 {
     public static void main(String[] args) {
         exibirBoasVindas(args);
